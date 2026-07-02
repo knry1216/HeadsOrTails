@@ -24,5 +24,8 @@ int main(){
 
     printf("\nHeads: %d, Tails: %d\n\n", heads,tails);
 
+    if(heads>tails)printf("You won!\n");
+    else printf("You lost!\n");
+
     return 0;
 }
